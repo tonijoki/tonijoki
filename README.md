@@ -15,7 +15,8 @@ Working with large-scale Moodle production environments, focusing on high availa
 - Authentication and external integrations
 - Linux system administration and automation
 - Open-source development and collaboration
-- AI and RAG solutions in education
+- Azure OpenAI model selection and configuration for Moodle
+- AI integrations and RAG solutions in education
 
 ## Technology stack
 
@@ -29,6 +30,8 @@ Working with large-scale Moodle production environments, focusing on high availa
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Telegraf](https://img.shields.io/badge/Telegraf-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 
 ## Open-source contributions
 

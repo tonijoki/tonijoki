@@ -32,4 +32,4 @@ Working with large-scale Moodle production environments, open-source development
 - [University of Helsinki](https://www.helsinki.fi/en)
 - [University of Helsinki Moodle](https://moodle.helsinki.fi/)
 - [Moodle](https://moodle.org/)
-- [Moodle Plugins Directory](https://moodle.org/plugins/)
+- [Moodle Marketplace](https://marketplace.moodle.com/)

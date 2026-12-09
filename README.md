@@ -1,4 +1,3 @@
-
 # Hi, I'm Toni
 
 ### Moodle Developer & Systems Administrator
@@ -6,15 +5,16 @@
 
 Working with large-scale Moodle production environments, open-source development, Linux infrastructure and automation in higher education.
 
-## Areas of expertise
+## Areas of expertise & interests
 
 - Moodle development and administration
-- High availability and clustered infrastructure
-- Performance optimization and troubleshooting
+- High availability and scalable infrastructure
+- Application and database performance optimization
 - PostgreSQL database administration
 - Authentication and external integrations
 - Linux system administration and automation
-- Open-source development
+- Open-source development and collaboration
+- AI and RAG solutions in education
 
 ## Technology stack
 
@@ -26,14 +26,6 @@ Working with large-scale Moodle production environments, open-source development
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## Professional interests
-
-- Scalable learning environments
-- Infrastructure automation
-- Application and database performance
-- Open-source collaboration
-- AI and RAG solutions in education
 
 ## Links
 

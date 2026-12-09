@@ -30,10 +30,9 @@ Working with large-scale Moodle production environments, focusing on high availa
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Telegraf](https://img.shields.io/badge/Telegraf-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square&logoColor=white)
 
-## Open-source contributions
+## Selected open-source contributions
 
 - **Moodle Core** – [MDL-89719](https://moodle.atlassian.net/browse/MDL-89719): Fix multilang filtering in calendar event titles. [Co-authored commit](https://github.com/moodle/moodle/commit/1bc1b8c47b440196ceb2f707e77db00838454843).
 - **Moodle FilterCodes** – [PR #368](https://github.com/michael-milette/moodle-filter_filtercodes/pull/368): Add an admin setting to disable the teamcards tag (open pull request).

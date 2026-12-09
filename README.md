@@ -30,6 +30,11 @@ Working with large-scale Moodle production environments, focusing on high availa
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Telegraf](https://img.shields.io/badge/Telegraf-22ADF6?style=flat-square&logo=influxdb&logoColor=white)
 
+## Open-source contributions
+
+- **Moodle Core** – [MDL-89719](https://moodle.atlassian.net/browse/MDL-89719): Fix multilang filtering in calendar event titles. [Co-authored commit](https://github.com/moodle/moodle/commit/1bc1b8c47b440196ceb2f707e77db00838454843).
+- **Moodle FilterCodes** – [PR #368](https://github.com/michael-milette/moodle-filter_filtercodes/pull/368): Add an admin setting to disable the teamcards tag (open pull request).
+
 ## Links
 
 - [University of Helsinki](https://www.helsinki.fi/en)

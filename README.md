@@ -3,7 +3,7 @@
 ### Moodle Developer & Systems Administrator
 **[University of Helsinki](https://www.helsinki.fi/en)**
 
-Working with large-scale Moodle production environments, open-source development, Linux infrastructure and automation in higher education.
+Working with large-scale Moodle production environments, focusing on high availability, performance, Linux infrastructure, automation and open-source development in higher education.
 
 ## Areas of expertise & interests
 
